@@ -11,3 +11,4 @@ A collection of useful notes that I have dotted arounds of scraps of paper, tran
 - [Git Notes](https://github.com/gibbardsteve/git-notes/wiki/git-notes)
 - [Git Setup](https://github.com/gibbardsteve/git-notes/wiki/git-setup)
 - [Git Workflow](https://github.com/gibbardsteve/git-notes/wiki/git-workflow)
+- [Git Commit](https://github.com/gibbardsteve/git-notes/wiki/git-commit)
