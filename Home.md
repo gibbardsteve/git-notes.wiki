@@ -12,3 +12,6 @@ A collection of useful notes that I have dotted arounds of scraps of paper, tran
 - [Git Setup](https://github.com/gibbardsteve/git-notes/wiki/git-setup)
 - [Git Workflow](https://github.com/gibbardsteve/git-notes/wiki/git-workflow)
 - [Git Commit](https://github.com/gibbardsteve/git-notes/wiki/git-commit)
+
+## Python
+- [Poetry Project](https://github.com/gibbardsteve/git-notes/wiki/Python-Project-%E2%80%90-Poetry)
